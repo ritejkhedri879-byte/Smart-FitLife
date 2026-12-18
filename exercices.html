@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart FitLife - Exercices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>Smart FitLife</h2>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="exercices.html">Exercices</a>
+            <a href="programme.html">Programme</a>
+        </nav>
+    </header>
+
+    <section class="titre-page">
+        <h1>Choose Your Activity</h1>
+        <p>Find the activity that suits you.</p>
+    </section>
+
+    <section class="exercices">
+        <div class="carte">
+            <img src="cardio.png" alt="Cardio">
+            <h2>Cardio</h2>
+            <p>Improve your endurance and stay active.</p>
+            <button class="ajouter">Ajouter</button>
+        </div>
+        <div class="carte">
+            <img src="yoga.png" alt="Yoga">
+            <h2>Yoga</h2>
+            <p>Relax your body and improve your balance.</p>
+            <button class="ajouter">Ajouter</button>
+        </div>
+        <div class="carte">
+            <img src="fitness.png" alt="Fitness">
+            <h2>Fitness</h2>
+            <p>Discover simple daily exercises.</p>
+            <button class="ajouter">Ajouter</button>
+        </div>
+    </section>
+
+    <section class="ma-liste">
+        <h2>My Selected Exercises</h2>
+        <p id="confirmation">No exercise selected.</p>
+        <ul id="liste"></ul>
+        <p>Nombre d'exercices : <span id="compteur">0</span></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Smart FitLife</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

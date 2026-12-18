@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart FitLife - Programme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>Smart FitLife</h2>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="exercices.html">Exercices</a>
+            <a href="programme.html">Programme</a>
+        </nav>
+    </header>
+
+    <section class="titre-page">
+        <h1>My Weekly Programme</h1>
+        <p>Organize your activities during the week.</p>
+    </section>
+
+    <section class="programme">
+        <div class="jour">
+            <h2>Monday</h2>
+            <p>Cardio</p>
+            <button class="termine">Terminé</button>
+            <button class="supprimer">Supprimer</button>
+        </div>
+        <div class="jour">
+            <h2>Wednesday</h2>
+            <p>Yoga</p>
+            <button class="termine">Terminé</button>
+            <button class="supprimer">Supprimer</button>
+        </div>
+        <div class="jour">
+            <h2>Friday</h2>
+            <p>Fitness</p>
+            <button class="termine">Terminé</button>
+            <button class="supprimer">Supprimer</button>
+        </div>
+    </section>
+
+    <section class="ajout-activite">
+        <h2>Ajouter une activité</h2>
+        <input type="text" id="nomActivite" placeholder="Nom de l'activité">
+        <select id="jourActivite">
+            <option value="">Choisir un jour</option>
+            <option value="Monday">Monday</option>
+            <option value="Tuesday">Tuesday</option>
+            <option value="Wednesday">Wednesday</option>
+            <option value="Thursday">Thursday</option>
+            <option value="Friday">Friday</option>
+            <option value="Saturday">Saturday</option>
+            <option value="Sunday">Sunday</option>
+        </select>
+        <button id="ajouterActivite">Ajouter</button>
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Smart FitLife</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
